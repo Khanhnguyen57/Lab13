@@ -1,0 +1,23 @@
+.bg-img1 {
+    background-color: #000;
+    background-size: cover;
+    background-position: center;
+    background-image: url("./img/OIP (2).jpg");
+    height: 500px;
+}
+
+.bg-img2 {
+    background-color: #000;
+    background-size: cover;
+    background-position: center;
+    background-image: url("./img/OIP (2).jpg");
+    height: 500px;
+}
+
+.bg-img3 {
+    background-color: #000;
+    background-size: cover;
+    background-position: center;
+    background-image: url("./img/OIP (2).jpg");
+    height: 500px;
+}
